@@ -33,8 +33,8 @@
                     <tr>
                         <td align="left" style="padding: 25px 30px; border-bottom: 1px solid #eeeeee;">
                             <!-- IMPORTANT: Replace src with a full HTTPS URL -->
-                            <img src="https://yourdomain.com/path/to/logo1.png" 
-                                 alt="univrev Logo" 
+                            <img src="http://intrevserv.com/logo1.png" 
+                                 alt="intrevserv Logo" 
                                  width="140" 
                                  style="display: block; border: 0; max-width: 100%; height: auto;">
                         </td>
@@ -57,7 +57,7 @@
                             <!-- Closing (Optional, adds legitimacy) -->
                             <p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.5; color: #555555; margin-top: 30px;">
                                 Sincerely,<br>
-                                <strong>The univrev Team</strong>
+                                <strong>The intrevserv Team</strong>
                             </p>
 
                         </td>
@@ -70,7 +70,7 @@
                                 This is an automated message. Please do not reply directly to this email.
                             </p>
                             <p style="margin: 0; font-size: 11px; color: #999999;">
-                                &copy; {{ date('Y') }} univrev. All rights reserved.<br>
+                                &copy; {{ date('Y') }} intrevserv. All rights reserved.<br>
                                 If you believe you received this message in error, please contact support.
                             </p>
                         </td>
