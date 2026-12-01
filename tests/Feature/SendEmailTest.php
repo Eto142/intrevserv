@@ -4,11 +4,15 @@ namespace Tests\Feature;
 
 use App\Mail\AdminSendMail;
 use Illuminate\Http\UploadedFile;
+use App\Models\SentEmail;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Mail;
 use Tests\TestCase;
 
 class SendEmailTest extends TestCase
 {
+    use RefreshDatabase;
+
     public function test_email_can_be_sent_with_an_attachment(): void
     {
         $attachment = UploadedFile::fake()->createWithContent('report.txt', 'Report contents');
@@ -35,5 +39,40 @@ class SendEmailTest extends TestCase
         $response->assertRedirect(route('send.email'));
         $response->assertSessionHasErrors('attachment');
         Mail::assertNothingSent();
+    }
+
+    public function test_one_sent_email_can_be_deleted(): void
+    {
+        $email = SentEmail::create([
+            'to' => 'recipient@example.com',
+            'subject' => 'Test subject',
+            'message' => 'Test message',
+        ]);
+
+        $response = $this->delete(route('sent-emails.destroy', $email));
+
+        $response->assertRedirect();
+        $response->assertSessionHas('success');
+        $this->assertDatabaseMissing('sent_emails', ['id' => $email->id]);
+    }
+
+    public function test_all_sent_emails_can_be_cleared(): void
+    {
+        SentEmail::create([
+            'to' => 'recipient@example.com',
+            'subject' => 'Test subject',
+            'message' => 'Test message',
+        ]);
+        SentEmail::create([
+            'to' => 'another@example.com',
+            'subject' => 'Another subject',
+            'message' => 'Another message',
+        ]);
+
+        $response = $this->delete(route('sent-emails.clear'));
+
+        $response->assertRedirect();
+        $response->assertSessionHas('success');
+        $this->assertDatabaseCount('sent_emails', 0);
     }
 }

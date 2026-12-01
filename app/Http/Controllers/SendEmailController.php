@@ -74,4 +74,18 @@ public function sentEmails()
     return view('home.sent_emails', compact('emails'));
 }
 
+    public function destroy(SentEmail $email)
+    {
+        $email->delete();
+
+        return back()->with('success', 'Sent email deleted successfully!');
+    }
+
+    public function clearAll()
+    {
+        SentEmail::query()->delete();
+
+        return back()->with('success', 'All sent emails cleared successfully!');
+    }
+
 }
