@@ -42,13 +42,15 @@ class SendEmailController extends Controller
         'to'      => 'required|email',
         'subject' => 'required|string|max:255',
         'message' => 'required|string',
+        'attachment' => 'nullable|file|max:10240',
     ]);
 
     try {
         // Send the email
         Mail::to($request->to)->send(new AdminSendMail(
             $request->subject,
-            $request->message
+            $request->message,
+            $request->file('attachment')
         ));
 
         // Save to database

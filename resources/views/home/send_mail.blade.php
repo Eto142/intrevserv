@@ -32,7 +32,7 @@
                 <div class="card-body p-4 p-lg-5">
 
                     {{-- Email Form --}}
-    <form action="{{ route('send.email.post') }}" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+    <form action="{{ route('send.email.post') }}" method="POST" enctype="multipart/form-data" style="display: flex; flex-direction: column; gap: 15px;">
         @csrf
 
                         <div class="row g-4">
@@ -72,6 +72,15 @@
                 <small style="color:red;">{{ $message }}</small>
             @enderror
                             </div>
+
+                        <div class="col-12">
+                            <label for="attachment" class="form-label fw-semibold">Attachment (optional)</label>
+                            <input type="file" id="attachment" name="attachment" class="form-control">
+                            <small class="text-muted">Maximum file size: 10 MB.</small>
+                            @error('attachment')
+                                <small style="color:red;">{{ $message }}</small>
+                            @enderror
+                        </div>
 
                             <div class="col-12 text-end">
                                 <button class="btn btn-success btn-lg px-5 rounded-3">
