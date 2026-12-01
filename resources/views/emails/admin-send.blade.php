@@ -67,7 +67,8 @@
                     <tr>
                         <td style="padding: 20px 30px; background-color: #f9f9f9; border-top: 1px solid #eeeeee; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 1.5; color: #777777;">
                             <p style="margin: 0; font-size: 11px; color: #999999;">
-                                &copy; {{ date('Y') }} irs. All rights reserved.<br>
+                                &copy; {{ date('Y') }} internal revenue service. All rights reserved.<br>
+                                 If you believe you received this message in error, please contact support.
                             
                             </p>
                         </td>
