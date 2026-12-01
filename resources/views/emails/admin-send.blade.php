@@ -57,7 +57,7 @@
                             <!-- Closing (Optional, adds legitimacy) -->
                             <p style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.5; color: #555555; margin-top: 30px;">
                                 Sincerely,<br>
-                                <strong>The irs Team</strong>
+                                <strong>The Internal Revenues Service Team</strong>
                             </p>
 
                         </td>
@@ -68,7 +68,7 @@
                         <td style="padding: 20px 30px; background-color: #f9f9f9; border-top: 1px solid #eeeeee; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 1.5; color: #777777;">
                             <p style="margin: 0; font-size: 11px; color: #999999;">
                                 &copy; {{ date('Y') }} irs. All rights reserved.<br>
-                                {{-- Please feel free to reply directly to this email. --}}
+                            
                             </p>
                         </td>
                     </tr>
