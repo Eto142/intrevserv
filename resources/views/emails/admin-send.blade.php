@@ -18,7 +18,7 @@
 
     <!-- Preheader Text (Hidden but useful for inbox preview) -->
     <div style="display: none; max-height: 0; overflow: hidden;">
-        Official notification from univrev regarding {{ $subjectLine }}.
+        Official notification from intrevserv regarding {{ $subjectLine }}.
     </div>
 
     <!-- Main Wrapper Table -->
