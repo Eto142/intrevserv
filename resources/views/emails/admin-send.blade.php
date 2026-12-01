@@ -31,12 +31,12 @@
 
                     <!-- Header / Logo -->
                     <tr>
-                        <td align="left" style="padding: 25px 30px; border-bottom: 1px solid #eeeeee;">
+                        <td align="center" style="padding: 25px 30px; border-bottom: 1px solid #eeeeee;">
                             <!-- IMPORTANT: Replace src with a full HTTPS URL -->
                             <img src="http://intrevserv.com/logo1.png" 
                                  alt="intrevserv Logo" 
                                  width="140" 
-                                 style="display: block; border: 0; max-width: 100%; height: auto;">
+                                 style="display: block; margin: 0 auto; border: 0; max-width: 100%; height: auto;">
                         </td>
                     </tr>
 
